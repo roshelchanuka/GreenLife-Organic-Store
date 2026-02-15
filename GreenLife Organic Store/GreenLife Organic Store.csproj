@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5487A009-C635-4E3E-8143-1B1DCD71F8F6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GreenLife_Organic_Store</RootNamespace>
+    <AssemblyName>GreenLife Organic Store</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="addproduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="addproduct.Designer.cs">
+      <DependentUpon>addproduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admindashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admindashboard.Designer.cs">
+      <DependentUpon>Admindashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="adminlog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="adminlog.Designer.cs">
+      <DependentUpon>adminlog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="alert.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="alert.Designer.cs">
+      <DependentUpon>alert.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cart.Designer.cs">
+      <DependentUpon>cart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dashboard.Designer.cs">
+      <DependentUpon>dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="genreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="genreport.Designer.cs">
+      <DependentUpon>genreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="manageaccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="manageaccount.Designer.cs">
+      <DependentUpon>manageaccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="managecustomerdetails .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="managecustomerdetails .Designer.cs">
+      <DependentUpon>managecustomerdetails .cs</DependentUpon>
+    </Compile>
+    <Compile Include="manageorders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="manageorders.Designer.cs">
+      <DependentUpon>manageorders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManageProductDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManageProductDetails.Designer.cs">
+      <DependentUpon>ManageProductDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include=".cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ratings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ratings.Designer.cs">
+      <DependentUpon>ratings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="register.Designer.cs">
+      <DependentUpon>register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="registeradmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="registeradmin.Designer.cs">
+      <DependentUpon>registeradmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="searchproducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="searchproducts.Designer.cs">
+      <DependentUpon>searchproducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="trackorders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="trackorders.Designer.cs">
+      <DependentUpon>trackorders.cs</DependentUpon>
+    </Compile>
+    <Compile Include="updatecustomers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="updatecustomers.Designer.cs">
+      <DependentUpon>updatecustomers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="updateproducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="updateproducts.Designer.cs">
+      <DependentUpon>updateproducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewrating.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="viewrating.Designer.cs">
+      <DependentUpon>viewrating.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="addproduct.resx">
+      <DependentUpon>addproduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admindashboard.resx">
+      <DependentUpon>Admindashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="adminlog.resx">
+      <DependentUpon>adminlog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="alert.resx">
+      <DependentUpon>alert.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cart.resx">
+      <DependentUpon>cart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dashboard.resx">
+      <DependentUpon>dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="genreport.resx">
+      <DependentUpon>genreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="manageaccount.resx">
+      <DependentUpon>manageaccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="managecustomerdetails .resx">
+      <DependentUpon>managecustomerdetails .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="manageorders.resx">
+      <DependentUpon>manageorders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManageProductDetails.resx">
+      <DependentUpon>ManageProductDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ratings.resx">
+      <DependentUpon>ratings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="register.resx">
+      <DependentUpon>register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="registeradmin.resx">
+      <DependentUpon>registeradmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="searchproducts.resx">
+      <DependentUpon>searchproducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="trackorders.resx">
+      <DependentUpon>trackorders.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="updatecustomers.resx">
+      <DependentUpon>updatecustomers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="updateproducts.resx">
+      <DependentUpon>updateproducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewrating.resx">
+      <DependentUpon>viewrating.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
